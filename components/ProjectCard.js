@@ -1,6 +1,5 @@
 import Image from "next/image";
 import BrowserFrame from "./BrowserFrame";
-import IbiraporuMockup from "./IbiraporuMockup";
 import Reveal from "./Reveal";
 import { ArrowUpRight, Check, Lock } from "./Icons";
 import { Button, Tag } from "./ui";
@@ -8,31 +7,25 @@ import { Button, Tag } from "./ui";
 function Media({ project }) {
   const { media } = project;
 
-  if (media.type === "image") {
-    return (
-      <BrowserFrame url={media.url}>
+  return (
+    <figure>
+      <BrowserFrame url={media.url} locked={media.locked}>
         <Image
           src={media.src}
           alt={media.alt}
-          width={1440}
-          height={900}
+          width={media.width}
+          height={media.height}
           sizes="(min-width: 1024px) 640px, 100vw"
           className="h-auto w-full"
           priority={project.index === "01"}
         />
       </BrowserFrame>
-    );
-  }
-
-  return (
-    <figure>
-      <BrowserFrame url="ibiraporu · demonstração" locked>
-        <IbiraporuMockup />
-      </BrowserFrame>
-      <figcaption className="mt-3 flex items-start gap-2 text-xs leading-relaxed text-subtle">
-        <Lock className="mt-px size-3.5 shrink-0" />
-        {media.caption}
-      </figcaption>
+      {media.caption && (
+        <figcaption className="mt-3 flex items-start gap-2 text-xs leading-relaxed text-subtle">
+          <Lock className="mt-px size-3.5 shrink-0" />
+          {media.caption}
+        </figcaption>
+      )}
     </figure>
   );
 }

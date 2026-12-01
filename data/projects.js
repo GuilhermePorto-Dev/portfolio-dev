@@ -28,6 +28,8 @@ export const projects = [
     media: {
       type: "image",
       src: "/projects/saturnools.png",
+      width: 1440,
+      height: 900,
       alt: "Página inicial do Saturnools mostrando as ferramentas em destaque: removedor de fundo, texto para áudio e gerador de QR Code.",
       url: "saturnools.com",
     },
@@ -56,8 +58,14 @@ export const projects = [
     tech: ["Next.js", "React", "JavaScript", "Tailwind CSS", "Supabase", "PostgreSQL", "APIs de IA"],
     link: null,
     media: {
-      type: "mockup",
-      caption: "Ilustração demonstrativa com dados fictícios. Código e dados reais são confidenciais.",
+      type: "image",
+      src: "/projects/ibiraporu.png",
+      width: 1350,
+      height: 612,
+      alt: "Tela inicial do Ibiraporu em um workspace de teste, com indicadores de datasets, registros, importações e pontos de atenção, além de um painel de insights.",
+      url: "ibiraporu · Empresa Teste",
+      locked: true,
+      caption: "Captura real da plataforma em um workspace de teste. Código-fonte e dados de clientes são confidenciais.",
     },
   },
 ];
