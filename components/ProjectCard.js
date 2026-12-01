@@ -108,13 +108,14 @@ export default function ProjectCard({ project, reversed = false }) {
             ))}
           </ul>
 
-          <div className="mt-8 pt-1 lg:mt-auto lg:pt-8">
-            {project.link ? (
+          <div className="mt-8 space-y-4 pt-1 lg:mt-auto lg:pt-8">
+            {project.link && (
               <Button href={project.link.href} external aria-label={`${project.link.label}: ${project.name} (abre em nova aba)`}>
                 {project.link.label}
                 <ArrowUpRight className="size-4" />
               </Button>
-            ) : (
+            )}
+            {project.proprietary && (
               <p className="text-xs leading-relaxed text-subtle">
                 Código-fonte fechado. Detalhes técnicos podem ser apresentados em entrevista.
               </p>

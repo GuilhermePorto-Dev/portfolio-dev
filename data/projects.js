@@ -1,4 +1,4 @@
-// ─────────────────────────────────────────────────────────────
+﻿// ─────────────────────────────────────────────────────────────
 // Projetos. Para marcar uma funcionalidade como "em desenvolvimento",
 // troque a string por { label: "...", wip: true }.
 // ─────────────────────────────────────────────────────────────
@@ -56,14 +56,14 @@ export const projects = [
       "Controle de acesso e organização multiempresa",
     ],
     tech: ["Next.js", "React", "JavaScript", "Tailwind CSS", "Supabase", "PostgreSQL", "APIs de IA"],
-    link: null,
+    link: { href: "https://ibiraporu.com.br", label: "Acessar projeto" },
     media: {
       type: "image",
-      src: "/projects/ibiraporu.png",
+      src: "/projects/ibiraporu-inicio.png",
       width: 1350,
-      height: 612,
-      alt: "Tela inicial do Ibiraporu em um workspace de teste, com indicadores de datasets, registros, importações e pontos de atenção, além de um painel de insights.",
-      url: "ibiraporu · Empresa Teste",
+      height: 508,
+      alt: "Tela inicial do Ibiraporu em um workspace de teste, com atalhos para dados e dashboards e indicadores de datasets ativos, registros, importações e pontos de atenção.",
+      url: "ibiraporu.com.br",
       locked: true,
       caption: "Captura real da plataforma em um workspace de teste. Código-fonte e dados de clientes são confidenciais.",
     },
